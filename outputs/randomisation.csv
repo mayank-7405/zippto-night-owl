@@ -1,0 +1,6 @@
+check,free_delivery,control,p_value
+Sample ratio (50/50) chi-square,21098.0,20902.0,0.3389
+City mix chi-square,,,0.4925
+Pre-launch orders per user,3.4076,3.4141,0.8257
+Pre-launch GMV per user,1961.7794,1972.9106,0.5337
+Signup date (days since 2025-01-01),381.3828,378.4312,0.0088

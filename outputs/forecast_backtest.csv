@@ -1,0 +1,4 @@
+model,mape_pct_last_14_days
+trend + weekday (all history),4.4
+"weekday average, last 4 weeks",3.68
+"trend + weekday, last 4 weeks",3.63

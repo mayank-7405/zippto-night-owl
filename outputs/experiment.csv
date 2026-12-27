@@ -1,0 +1,11 @@
+metric,free_delivery,control,difference,ci_low,ci_high,lift_pct,p_value
+Night conversion (share of users with 1+ night order),0.21528,0.21175,0.00353,-0.00431,0.01137,1.66753,0.37728
+Night orders per assigned user,0.74671,0.65013,0.09658,0.06696,0.12619,14.855,0.0
+"Night variable CM per user, Rs (before fixed store cost)",27.82105,40.29844,-12.47739,-14.15543,-10.79935,-30.96246,0.0
+"Night CM per user, Rs (after allocated store cost)",-24.50544,-5.47783,-19.02761,-20.33711,-17.71811,347.35665,0.0
+Day orders per assigned user,3.45393,3.4213,0.03263,-0.02598,0.09124,0.95373,0.27517
+"Total variable CM per user, day+night, Rs",364.37063,371.83566,-7.46503,-13.77204,-1.15802,-2.00762,0.02035
+"Night AOV, Rs",475.53594,474.54272,0.99322,-4.22024,6.30377,0.2093,0.71115
+"Night variable CM per order, Rs",37.25838,61.98528,-24.7269,-25.93338,-23.57751,-39.89156,0.0
+"Night CM per order, Rs (after store cost)",-32.81807,-8.42576,-24.39231,-25.89127,-22.82448,-289.49689,0.0
+"Night orders per user, CUPED-adjusted",0.74672,0.65012,0.0966,0.06699,0.12622,14.85952,0.0
